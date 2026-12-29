@@ -3,3 +3,7 @@
 .no-mistakes/
 knowledge/local/evidence.json
 knowledge/local/aggregated.json
+
+# Persönliche Ergänzungen zu den Projektregeln
+CLAUDE.local.md
+.cursor/rules/.local/

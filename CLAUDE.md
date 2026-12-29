@@ -1,3 +1,2 @@
+<!-- Nur Verweis. Regeln stehen in AGENTS.md, nicht hier ändern. -->
 @AGENTS.md
-
-Einstieg für Agenten: `SKILL.md`. Kein Pi-Package mehr.
